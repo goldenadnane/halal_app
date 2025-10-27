@@ -1,0 +1,45 @@
+[
+  {
+    "id": "user-1",
+    "email": "customer@test.com",
+    "password": "password123",
+    "name": "John Smith",
+    "phone": "+1234567890",
+    "role": "customer",
+    "address": "123 Main Street, New York, NY 10001",
+    "avatar": "https://i.pravatar.cc/150?img=12",
+    "createdAt": "2024-01-01T10:00:00Z"
+  },
+  {
+    "id": "user-2",
+    "email": "owner@test.com",
+    "password": "password123",
+    "name": "Mike Johnson",
+    "phone": "+1234567891",
+    "role": "owner",
+    "restaurantId": "rest-1",
+    "avatar": "https://i.pravatar.cc/150?img=33",
+    "createdAt": "2024-01-02T10:00:00Z"
+  },
+  {
+    "id": "user-3",
+    "email": "admin@test.com",
+    "password": "password123",
+    "name": "Sarah Admin",
+    "phone": "+1234567892",
+    "role": "admin",
+    "avatar": "https://i.pravatar.cc/150?img=45",
+    "createdAt": "2024-01-03T10:00:00Z"
+  },
+  {
+    "id": "user-4",
+    "email": "owner2@test.com",
+    "password": "password123",
+    "name": "Ahmed Khan",
+    "phone": "+1234567893",
+    "role": "owner",
+    "restaurantId": "rest-2",
+    "avatar": "https://i.pravatar.cc/150?img=60",
+    "createdAt": "2024-01-04T10:00:00Z"
+  }
+]

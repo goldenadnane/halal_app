@@ -1,0 +1,235 @@
+[
+  {
+    "id": "menu-1",
+    "restaurantId": "rest-1",
+    "name": "Classic Cheeseburger",
+    "description": "100% halal beef patty with cheddar cheese, lettuce, tomato, and our special sauce",
+    "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500",
+    "price": 12.99,
+    "categoryId": "cat-1",
+    "categoryName": "Burgers",
+    "isPopular": true,
+    "isAvailable": true,
+    "hasPromo": true,
+    "promoLabel": "20% OFF",
+    "discountedPrice": 10.39,
+    "tags": ["halal", "popular"],
+    "optionGroups": [
+      {
+        "id": "og-1",
+        "name": "Choose Your Size",
+        "required": true,
+        "multiSelect": false,
+        "options": [
+          { "id": "opt-1", "name": "Regular", "price": 0 },
+          { "id": "opt-2", "name": "Large", "price": 3 }
+        ]
+      },
+      {
+        "id": "og-2",
+        "name": "Add Extras",
+        "required": false,
+        "multiSelect": true,
+        "options": [
+          { "id": "opt-3", "name": "Extra Cheese", "price": 1.5 },
+          { "id": "opt-4", "name": "Bacon", "price": 2 },
+          { "id": "opt-5", "name": "Avocado", "price": 2.5 }
+        ]
+      }
+    ],
+    "createdAt": "2024-02-01T10:00:00Z"
+  },
+  {
+    "id": "menu-2",
+    "restaurantId": "rest-1",
+    "name": "Chicken Burger",
+    "description": "Crispy halal chicken breast with mayo and pickles",
+    "image": "https://images.unsplash.com/photo-1606755962773-d324e0a13086?w=500",
+    "price": 11.99,
+    "categoryId": "cat-1",
+    "categoryName": "Burgers",
+    "isPopular": false,
+    "isAvailable": true,
+    "tags": ["halal"],
+    "optionGroups": [
+      {
+        "id": "og-1",
+        "name": "Choose Your Size",
+        "required": true,
+        "multiSelect": false,
+        "options": [
+          { "id": "opt-1", "name": "Regular", "price": 0 },
+          { "id": "opt-2", "name": "Large", "price": 3 }
+        ]
+      }
+    ],
+    "createdAt": "2024-02-01T10:00:00Z"
+  },
+  {
+    "id": "menu-3",
+    "restaurantId": "rest-1",
+    "name": "French Fries",
+    "description": "Crispy golden fries with your choice of dipping sauce",
+    "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=500",
+    "price": 4.99,
+    "categoryId": "cat-2",
+    "categoryName": "Sides",
+    "isPopular": true,
+    "isAvailable": true,
+    "tags": ["vegetarian"],
+    "optionGroups": [
+      {
+        "id": "og-3",
+        "name": "Size",
+        "required": true,
+        "multiSelect": false,
+        "options": [
+          { "id": "opt-6", "name": "Small", "price": 0 },
+          { "id": "opt-7", "name": "Medium", "price": 2 },
+          { "id": "opt-8", "name": "Large", "price": 3 }
+        ]
+      }
+    ],
+    "createdAt": "2024-02-01T10:00:00Z"
+  },
+  {
+    "id": "menu-4",
+    "restaurantId": "rest-2",
+    "name": "Mixed Grill Platter",
+    "description": "Assorted halal grilled meats with rice and salad",
+    "image": "https://images.unsplash.com/photo-1544025162-d76694265947?w=500",
+    "price": 24.99,
+    "categoryId": "cat-3",
+    "categoryName": "Main Dishes",
+    "isPopular": true,
+    "isAvailable": true,
+    "hasPromo": true,
+    "promoLabel": "Chef's Special",
+    "tags": ["halal", "popular"],
+    "createdAt": "2024-02-01T10:00:00Z"
+  },
+  {
+    "id": "menu-5",
+    "restaurantId": "rest-2",
+    "name": "Falafel Wrap",
+    "description": "Crispy falafel with tahini sauce and fresh vegetables",
+    "image": "https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=500",
+    "price": 9.99,
+    "categoryId": "cat-3",
+    "categoryName": "Main Dishes",
+    "isPopular": false,
+    "isAvailable": true,
+    "tags": ["vegetarian", "halal"],
+    "createdAt": "2024-02-01T10:00:00Z"
+  },
+  {
+    "id": "menu-6",
+    "restaurantId": "rest-2",
+    "name": "Hummus Platter",
+    "description": "Creamy hummus with warm pita bread",
+    "image": "https://images.unsplash.com/photo-1541519920649-a1a4d7ad3d9d?w=500",
+    "price": 7.99,
+    "categoryId": "cat-4",
+    "categoryName": "Appetizers",
+    "isPopular": true,
+    "isAvailable": true,
+    "tags": ["vegetarian", "vegan", "halal"],
+    "createdAt": "2024-02-01T10:00:00Z"
+  },
+  {
+    "id": "menu-7",
+    "restaurantId": "rest-5",
+    "name": "Margherita Pizza",
+    "description": "Classic pizza with fresh mozzarella, tomato sauce, and basil",
+    "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=500",
+    "price": 15.99,
+    "categoryId": "cat-5",
+    "categoryName": "Pizza",
+    "isPopular": true,
+    "isAvailable": true,
+    "hasPromo": false,
+    "tags": ["vegetarian", "halal"],
+    "optionGroups": [
+      {
+        "id": "og-4",
+        "name": "Size",
+        "required": true,
+        "multiSelect": false,
+        "options": [
+          { "id": "opt-9", "name": "Small (10\")", "price": 0 },
+          { "id": "opt-10", "name": "Medium (12\")", "price": 4 },
+          { "id": "opt-11", "name": "Large (14\")", "price": 7 }
+        ]
+      },
+      {
+        "id": "og-5",
+        "name": "Extra Toppings",
+        "required": false,
+        "multiSelect": true,
+        "options": [
+          { "id": "opt-12", "name": "Mushrooms", "price": 2 },
+          { "id": "opt-13", "name": "Olives", "price": 1.5 },
+          { "id": "opt-14", "name": "Extra Cheese", "price": 3 }
+        ]
+      }
+    ],
+    "createdAt": "2024-02-01T10:00:00Z"
+  },
+  {
+    "id": "menu-8",
+    "restaurantId": "rest-5",
+    "name": "Pepperoni Pizza",
+    "description": "Classic pepperoni with mozzarella cheese",
+    "image": "https://images.unsplash.com/photo-1628840042765-356cda07504e?w=500",
+    "price": 17.99,
+    "categoryId": "cat-5",
+    "categoryName": "Pizza",
+    "isPopular": true,
+    "isAvailable": true,
+    "hasPromo": true,
+    "promoLabel": "Buy 1 Get 1",
+    "tags": ["halal", "popular"],
+    "optionGroups": [
+      {
+        "id": "og-4",
+        "name": "Size",
+        "required": true,
+        "multiSelect": false,
+        "options": [
+          { "id": "opt-9", "name": "Small (10\")", "price": 0 },
+          { "id": "opt-10", "name": "Medium (12\")", "price": 4 },
+          { "id": "opt-11", "name": "Large (14\")", "price": 7 }
+        ]
+      }
+    ],
+    "createdAt": "2024-02-01T10:00:00Z"
+  },
+  {
+    "id": "menu-9",
+    "restaurantId": "rest-3",
+    "name": "Power Bowl",
+    "description": "Quinoa, grilled chicken, avocado, and fresh vegetables",
+    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=500",
+    "price": 13.99,
+    "categoryId": "cat-6",
+    "categoryName": "Bowls",
+    "isPopular": true,
+    "isAvailable": true,
+    "tags": ["healthy", "gluten-free"],
+    "createdAt": "2024-02-01T10:00:00Z"
+  },
+  {
+    "id": "menu-10",
+    "restaurantId": "rest-3",
+    "name": "Green Smoothie",
+    "description": "Spinach, banana, mango, and coconut milk",
+    "image": "https://images.unsplash.com/photo-1505252585461-04db1eb84625?w=500",
+    "price": 7.99,
+    "categoryId": "cat-7",
+    "categoryName": "Drinks",
+    "isPopular": false,
+    "isAvailable": true,
+    "tags": ["vegan", "healthy"],
+    "createdAt": "2024-02-01T10:00:00Z"
+  }
+]

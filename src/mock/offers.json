@@ -1,0 +1,58 @@
+[
+  {
+    "id": "offer-1",
+    "restaurantId": "rest-1",
+    "title": "20% Off All Burgers",
+    "description": "Get 20% off on all burger items",
+    "discountType": "percentage",
+    "discountValue": 20,
+    "minOrderAmount": 10,
+    "code": "BURGER20",
+    "startDate": "2025-10-01T00:00:00Z",
+    "endDate": "2025-11-30T23:59:59Z",
+    "isActive": true,
+    "createdAt": "2025-09-25T10:00:00Z"
+  },
+  {
+    "id": "offer-2",
+    "restaurantId": "rest-5",
+    "title": "Buy 1 Get 1 Free Pizza",
+    "description": "Order any large pizza and get another one free",
+    "discountType": "percentage",
+    "discountValue": 50,
+    "minOrderAmount": 20,
+    "code": "PIZZA2FOR1",
+    "startDate": "2025-10-15T00:00:00Z",
+    "endDate": "2025-11-15T23:59:59Z",
+    "isActive": true,
+    "createdAt": "2025-10-10T10:00:00Z"
+  },
+  {
+    "id": "offer-3",
+    "restaurantId": "rest-2",
+    "title": "$5 Off Your Order",
+    "description": "Get $5 off on orders over $25",
+    "discountType": "fixed",
+    "discountValue": 5,
+    "minOrderAmount": 25,
+    "code": "SAVE5",
+    "startDate": "2025-10-01T00:00:00Z",
+    "endDate": "2025-12-31T23:59:59Z",
+    "isActive": true,
+    "createdAt": "2025-09-28T10:00:00Z"
+  },
+  {
+    "id": "offer-4",
+    "restaurantId": "rest-3",
+    "title": "Free Smoothie",
+    "description": "Free smoothie with any bowl purchase",
+    "discountType": "fixed",
+    "discountValue": 7.99,
+    "minOrderAmount": 15,
+    "code": "FREESMOOTHIE",
+    "startDate": "2025-10-20T00:00:00Z",
+    "endDate": "2025-11-20T23:59:59Z",
+    "isActive": true,
+    "createdAt": "2025-10-15T10:00:00Z"
+  }
+]
